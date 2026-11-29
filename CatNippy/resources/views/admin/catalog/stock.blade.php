@@ -22,7 +22,7 @@
             <div class="row align-items-center">
                 <div class="col-md-7">
                     <div class="text-secondary small">Product SKU</div>
-                    <h5>LR-1001 — Everyday Canvas Backpack</h5>
+                    <h5>CN-1001 — Cat Trip</h5>
                     <p class="text-secondary mb-md-0">
                         Supplier stock synchronization
                     </p>
