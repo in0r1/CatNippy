@@ -14,7 +14,7 @@ to make it run
 composer install
 npm install
 npm run build
-#create your onw .env
+cp .env.example .env
 ```
 Example Database configuration
 
