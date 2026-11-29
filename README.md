@@ -19,6 +19,23 @@ npm run build
 Example Database configuration
 
 ```bash
+sudo mysql
+```
+in mysql
+```
+CREATE DATABASE catnippy;
+
+CREATE USER 'catnippy_user'@'localhost' IDENTIFIED BY 'your_password';
+
+GRANT ALL PRIVILEGES ON *.* TO 'catnippy_user'@'localhost';
+
+FLUSH PRIVILEGES;
+
+EXIT;
+```
+
+edit .env
+```bash
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
