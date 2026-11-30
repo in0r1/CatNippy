@@ -17,6 +17,7 @@ class DatabaseSeeder extends Seeder
             ProductSeeder::class,
             UserSeeder::class,
             OrderSeeder::class,
+            ProductReviewSeeder::class,
         ]);
     }
 }
